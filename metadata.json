@@ -1,0 +1,7 @@
+{
+  "name": "NirmaanFlow - Construction Management Suite",
+  "description": "A comprehensive construction field management platform for real-time site monitoring, attendance tracking, and material management in the Indian construction sector.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
